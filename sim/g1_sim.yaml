@@ -1,0 +1,72 @@
+control_dt: 0.02
+
+msg_type: "hg"     # "hg" or "go"
+imu_type: "pelvis"    # "torso" or "pelvis"
+
+lowcmd_topic: "rt/lowcmd"
+lowstate_topic: "rt/lowstate"
+
+policy_path: "policy/g1/policy.pt"
+history_length: 10
+
+joint2motor_idx: [0, 6, 12, 1, 7, 13, 2, 8, 14, 3, 9, 15, 22, 4, 10, 16, 23, 5, 11, 17, 24, 18, 25, 19, 26, 20, 27, 21, 28]
+
+kps : [
+    200, 150, 150, 200,  20,  20,
+    200, 150, 150, 200,  20,  20,
+    200, 200, 200,
+    100, 100, 50,  50,  40,  40,  40,
+    100, 100,  50,  50,  40,  40,  40
+]
+
+kds : [
+    5, 5, 5, 5, 2, 2,
+    5, 5, 5, 5, 2, 2,
+    5, 5, 5,
+    2, 2, 2, 2, 2, 2, 2,
+    2, 2, 2, 2, 2, 2, 2
+]
+
+
+default_joint_pos  : [
+    -0.20,  # motor 0
+     0.00,  # motor 1
+     0.00,  # motor 2
+     0.42,  # motor 3
+    -0.23,  # motor 4
+     0.00,  # motor 5
+    -0.20,  # motor 6
+     0.00,  # motor 7
+     0.00,  # motor 8
+     0.42,  # motor 9
+    -0.23,  # motor 10
+     0.00,  # motor 11
+     0.00,  # motor 12
+     0.00,  # motor 13
+     0.00,  # motor 14
+     0.35,  # motor 15
+     0.18,  # motor 16
+     0.00,  # motor 17
+     0.87,  # motor 18
+     0.00,  # motor 19
+     0.00,  # motor 20
+     0.00,  # motor 21
+     0.35,  # motor 22
+    -0.18,  # motor 23
+     0.00,  # motor 24
+     0.87,  # motor 25
+     0.00,  # motor 26
+     0.00,  # motor 27
+     0.00   # motor 28
+]
+
+
+ang_vel_scale: 1.0
+dof_pos_scale: 1.0
+dof_vel_scale: 1.0
+action_scale: 0.25
+command_scale: [1.0, 1.0, 1.0]
+num_actions: 29
+num_obs: 96
+
+command_range: {lin_vel_x: [-0.4, 0.7], lin_vel_y: [-0.4, 0.4], ang_vel_z: [-1.57, 1.57]}

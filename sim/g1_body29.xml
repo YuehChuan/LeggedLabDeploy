@@ -1,4 +1,4 @@
-<mujoco model="g1_29dof_rev_1_0">
+<mujoco model="g1_body29">
   <compiler angle="radian" meshdir="meshes"/>
 
   <!-- <option timestep='0.001' iterations='50' solver='PGS' gravity='0 0 -9.81'></option> -->
